@@ -1,9 +1,9 @@
 {
   "$schema": "https://opencode.ai/config.json",
   "provider": {
-    "deepseek": {
+    "maas": {
       "npm": "@ai-sdk/openai-compatible",
-      "name": "DeepSeek V3.2",
+      "name": "OpenShift AI MaaS",
       "options": {
         "baseURL": "{env:OPENAI_BASE_URL}",
         "apiKey": "{env:OPENAI_API_KEY}",
@@ -11,16 +11,19 @@
         "timeout": 600000
       },
       "models": {
-        "deepseek-v32": {
-          "name": "DeepSeek V3.2",
+        "amazon-ergo": {
+          "name": "Amazon Ergo 1.0",
           "limit": {
             "context": 131072,
             "output": 8192
+          },
+          "options": {
+            "reasoningEffort": "medium"
           }
         }
       }
     }
   },
-  "model": "deepseek/deepseek-v32",
+  "model": "maas/amazon-ergo",
   "autoupdate": false
 }
