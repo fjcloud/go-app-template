@@ -1,9 +1,9 @@
-# Card Scout — ARO template
+# Card Scout — ROSA template
 
 Generate one English Go page from scratch: show the cards, analyze them, check a
 price with its source and MLflow trace. The platform owns the models and data.
 
-1. Complete the [ARO platform workshop](https://fjcloud.github.io/aro-ai-app-platform/).
+1. Complete the [ROSA platform workshop](https://fjcloud.github.io/rosa-ai-app-platform/).
 2. Open this branch in Dev Spaces and ask OpenCode to follow [AGENTS.md](AGENTS.md).
 3. It runs the provided `npm test`, fixes app failures, then ships using
    [DELIVERY.md](DELIVERY.md) and runs `APP_URL=https://your-route npm run test:live`.
@@ -17,4 +17,4 @@ Dev Spaces includes a local-only test-browser component. For local development,
 run `npm ci && npm run setup` to install Chromium instead. The app image remains
 Go only. No application credentials, filters, pagination or extra services to build.
 
-The main branch belongs to ROSA. This ARO template uses `aro-card-scout`.
+This branch is the starter for the ROSA Card Scout workshop.

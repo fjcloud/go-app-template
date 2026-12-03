@@ -3,7 +3,7 @@
   "provider": {
     "deepseek": {
       "npm": "@ai-sdk/openai-compatible",
-      "name": "DeepSeek-V4 Pro",
+      "name": "DeepSeek V3.2",
       "options": {
         "baseURL": "{env:OPENAI_BASE_URL}",
         "apiKey": "{env:OPENAI_API_KEY}",
@@ -11,16 +11,16 @@
         "timeout": 600000
       },
       "models": {
-        "deepseekv4pro": {
-          "name": "DeepSeek-V4 Pro",
+        "deepseek-v32": {
+          "name": "DeepSeek V3.2",
           "limit": {
             "context": 131072,
-            "output": 32768
+            "output": 8192
           }
         }
       }
     }
   },
-  "model": "deepseek/deepseekv4pro",
+  "model": "deepseek/deepseek-v32",
   "autoupdate": false
 }
